@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Ice Creams — Artisanal Creamery, Est. 1986</title>
+  <meta name="description" content="Small-batch slow-churned ice creams crafted in Chennai since 1986. Explore seasonal scoops, build a 4-scoop tasting box, and watch our creamery reels." />
+
+  <!-- Editorial Typography: Fraunces + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Batch Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-track">
+      <span>BATCH #048 CHURNING NOW AT -14°C</span>
+      <span class="ticker-dot"></span>
+      <span>USE CODE <strong>ROYAL15</strong> FOR 15% OFF YOUR TASTING BAG</span>
+      <span class="ticker-dot"></span>
+      <span>DRY-ICE INSULATED DELIVERY ACROSS CHENNAI IN 45 MINS</span>
+      <span class="ticker-dot"></span>
+      <span>SMALL-BATCH CREAMERY · EST. 1986</span>
+      <span class="ticker-dot"></span>
+      <span>BATCH #048 CHURNING NOW AT -14°C</span>
+      <span class="ticker-dot"></span>
+      <span>USE CODE <strong>ROYAL15</strong> FOR 15% OFF YOUR TASTING BAG</span>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Royal Ice Creams Home">
+        <span class="brand-crest">
+          <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M12 16.5C12 13.1863 14.6863 10.5 18 10.5C21.3137 10.5 24 13.1863 24 16.5H12Z" fill="#0EA5E9"/>
+            <path d="M13 18.5H23L18 28L13 18.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M15.5 9L18 6.5L20.5 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Royal Ice Creams</span>
+          <span class="brand-est">CREAMERY · EST. 1986</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#flavors">Flavors</a>
+        <a href="#tasting-box">Tasting Box</a>
+        <a href="#reels">Creamery Reels</a>
+        <a href="#craft">Our Craft</a>
+        <a href="#parlours">Parlours</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-ghost btn-sm" id="openEventModalBtn" type="button">Event Cart</button>
+        <button class="bag-trigger" id="openBagBtn" type="button" aria-label="Open Tasting Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-label">Tasting Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top">
+
+    <!-- Editorial Hero with Floating Video Stage -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            <span>SMALL-BATCH CHURNED IN CHENNAI</span>
+          </div>
+          <h1 class="hero-title">
+            Slow-churned dairy,<br />
+            <em>roasted cacao</em> &amp;<br />
+            chilled sky-air texture.
+          </h1>
+          <p class="hero-lead">
+            Since 1986, Royal Ice Creams has steeped whole Madagascar vanilla pods, Nilgiri estate cream, and hand-roasted pistachios for 72 hours before a single drop enters the batch freezer.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#flavors" class="btn-primary">
+              <span>Explore Today's Scoops</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#tasting-box" class="btn-outline">Build 4-Scoop Box</a>
+          </div>
+
+          <div class="hero-specs">
+            <div class="spec-item">
+              <span class="spec-num">14.2%</span>
+              <span class="spec-label">A2 Butterfat</span>
+            </div>
+            <div class="spec-divider"></div>
+            <div class="spec-item">
+              <span class="spec-num">72 hrs</span>
+              <span class="spec-label">Cold Infusion</span>
+            </div>
+            <div class="spec-divider"></div>
+            <div class="spec-item">
+              <span class="spec-num">-14°C</span>
+              <span class="spec-label">Serving Temp</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual + Two Levitating Live Video Reels -->
+        <div class="hero-stage">
+          <div class="hero-main-frame">
+            <img
+              src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1000&q=85"
+              alt="Artisanal Royal Ice Creams scoops in a chilled porcelain bowl"
+              class="hero-main-img"
+            />
+            <div class="hero-stamp">
+              <span>BATCH 048</span>
+              <strong>CHURNED TODAY</strong>
+            </div>
+          </div>
+
+          <!-- Floating Video Reel 1 (Top Right) -->
+          <button class="hero-float-reel float-reel-a" type="button" data-open-reel="0" aria-label="Watch Slow Churn Reel">
+            <video class="reel-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=480&q=80">
+              <source src="https://assets.mixkit.co/videos/preview/mixkit-serving-ice-cream-balls-in-a-glass-bowl-43597-large.mp4" type="video/mp4" />
+            </video>
+            <div class="float-reel-overlay">
+              <span class="reel-live-badge"><i class="play-tri"></i> 0:18</span>
+              <span class="reel-caption">Belgian Espresso Pour</span>
+            </div>
+          </button>
+
+          <!-- Floating Video Reel 2 (Bottom Left) -->
+          <button class="hero-float-reel float-reel-b" type="button" data-open-reel="1" aria-label="Watch Waffle Cone Press Reel">
+            <video class="reel-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=480&q=80">
+              <source src="https://assets.mixkit.co/videos/preview/mixkit-ice-cream-melting-on-a-cone-close-up-43600-large.mp4" type="video/mp4" />
+            </video>
+            <div class="float-reel-overlay">
+              <span class="reel-live-badge"><i class="play-tri"></i> 0:14</span>
+              <span class="reel-caption">Fresh Cone Roll</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor Menu with Sliding Filter Tabs -->
+    <section class="section-mint" id="flavors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">TODAY'S FREEZER LEDGER</span>
+            <h2 class="section-title">Click any scoop to open Scoop Studio.</h2>
+          </div>
+          <p class="section-note">
+            Every pint is hand-packed without stabilizers or artificial gums. Tap a flavor card for tasting notes, or quick-add straight into your tasting bag.
+          </p>
+        </div>
+
+        <!-- Sliding Pill Filter Bar -->
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Flavor Categories">
+            <div class="filter-slider" id="filterSlider" aria-hidden="true"></div>
+            <button class="filter-btn active" type="button" role="tab" data-category="all">All Flavors</button>
+            <button class="filter-btn" type="button" role="tab" data-category="signature">Signature Dairy</button>
+            <button class="filter-btn" type="button" role="tab" data-category="roast">Roast &amp; Cacao</button>
+            <button class="filter-btn" type="button" role="tab" data-category="sorbet">Sorbet &amp; Fruit</button>
+            <button class="filter-btn" type="button" role="tab" data-category="limited">Limited Batch</button>
+          </div>
+          <span class="flavor-count-meta" id="flavorCountMeta">Showing 12 batches</span>
+        </div>
+
+        <!-- Flavor Grid (Populated via script.js) -->
+        <div class="flavor-grid" id="flavorGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Scoop Royal Tasting Box Builder -->
+    <section class="section-slate" id="tasting-box">
+      <div class="container">
+        <div class="tasting-box-shell">
+          <div class="tasting-box-left">
+            <span class="section-kicker">CURATED HOME FLIGHT</span>
+            <h2 class="section-title">Build your 4-Scoop Royal Tasting Box.</h2>
+            <p class="section-note">
+              Pick any four 150ml tasting tubs packed in an insulated thermal sleeve for a flat <strong>₹680</strong> (save up to ₹240).
+            </p>
+
+            <!-- 4 Interactive Slots -->
+            <div class="box-slots" id="boxSlots"></div>
+
+            <div class="box-footer-bar">
+              <div class="box-price-meta">
+                <span class="mono-label">FLIGHT TOTAL</span>
+                <div class="box-price-row">
+                  <strong>₹680</strong>
+                  <span class="box-progress-text" id="boxProgressText">0 / 4 tubs selected</span>
+                </div>
+              </div>
+              <div class="box-actions">
+                <button class="btn-ghost btn-sm" id="autoFillBoxBtn" type="button">Chef's Pick</button>
+                <button class="btn-primary" id="addBoxToBagBtn" type="button" disabled>Add Box to Bag</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tasting-box-right">
+            <div class="picker-header">
+              <span class="mono-label">SELECT FLAVORS TO FILL SLOTS</span>
+              <button class="text-link" id="clearBoxBtn" type="button">Reset box</button>
+            </div>
+            <div class="box-flavor-picker" id="boxFlavorPicker"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- From Churn to Cone: Asymmetric Floating Video Gallery -->
+    <section class="section-mint" id="reels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">FROM CHURN TO CONE · 60FPS REELS</span>
+            <h2 class="section-title">Inside the cold room, unedited.</h2>
+          </div>
+          <p class="section-note">
+            Hover to preview in motion, or tap any floating reel to open Reels Theater and jump straight to tasting the featured scoop.
+          </p>
+        </div>
+
+        <div class="floating-reels-grid" id="floatingReelsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Dark Espresso Craftsmanship Band -->
+    <section class="section-espresso" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-intro">
+          <span class="section-kicker kicker-sky">HERITAGE CRAFT · SINCE 1986</span>
+          <h2 class="section-title title-light">No shortcuts. No palm oils. Only patient cold.</h2>
+          <p class="craft-lead">
+            Most commercial tubs whip 100% air into vegetable fat. Our horizontal Italian batch freezers cap overrun at 22%, yielding a dense, velvety scoop that melts cleanly on the palate.
+          </p>
+
+          <div class="craft-tabs" id="craftTabs">
+            <button class="craft-tab active" type="button" data-craft="0">
+              <span class="craft-idx">01</span>
+              <span>Single-Origin Nilgiri Cream</span>
+            </button>
+            <button class="craft-tab" type="button" data-craft="1">
+              <span class="craft-idx">02</span>
+              <span>72-Hour Cold Steep Extraction</span>
+            </button>
+            <button class="craft-tab" type="button" data-craft="2">
+              <span class="craft-idx">03</span>
+              <span>Hand-Torched Sugar &amp; Nuts</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="craft-detail-card" id="craftDetailCard">
+          <div class="craft-media-wrap">
+            <img id="craftImg" src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=85" alt="Creamery craftsmanship" />
+            <span class="craft-temp-tag" id="craftBadge">4°C PASTEURIZED</span>
+          </div>
+          <div class="craft-card-body">
+            <h3 id="craftHeading">Single-Origin Nilgiri Cream</h3>
+            <p id="craftDesc">Collected every dawn from pasture-fed herds in the Nilgiri foothills, delivered chilled within six hours, and gently vat-pasteurized to preserve natural sweet grass aromatics.</p>
+            <div class="craft-metrics" id="craftMetrics">
+              <div><span>FAT RATIO</span><strong>14.2%</strong></div>
+              <div><span>OVERRUN</span><strong>22% MAX</strong></div>
+              <div><span>STABILIZERS</span><strong>0.0%</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chennai Flagship Parlours -->
+    <section class="section-slate" id="parlours">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">CHENNAI FLAGSHIP PARLOURS</span>
+            <h2 class="section-title">Visit a tasting counter near you.</h2>
+          </div>
+          <p class="section-note">
+            Every parlour pours fresh espresso affogatos and bakes cardamom waffle cones to order until 11:30 PM.
+          </p>
+        </div>
+
+        <div class="parlour-grid" id="parlourGrid"></div>
+
+        <!-- Event Cart Catering Callout -->
+        <div class="event-banner">
+          <div class="event-banner-copy">
+            <span class="section-kicker kicker-sky">WEDDINGS &amp; PRIVATE EVENTS</span>
+            <h3>Roll our vintage Royal Gelato Cart into your celebration.</h3>
+            <p>Custom monogrammed cups, live waffle cone pressing, and a dedicated scoop master for 50 to 800 guests across Tamil Nadu.</p>
+          </div>
+          <button class="btn-sky" id="openEventModalBtn2" type="button">Request Cart Quote</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name footer-logo">Royal Ice Creams</span>
+        <p>Handcrafted small-batch creamery in Chennai since 1986. Churned daily, never warehoused.</p>
+        <div class="footer-meta-mono">FSSAI LIC · 12426002001986</div>
+      </div>
+      <div class="footer-col">
+        <h4>Creamery</h4>
+        <a href="#flavors">Today's Flavors</a>
+        <a href="#tasting-box">4-Scoop Tasting Box</a>
+        <a href="#reels">Creamery Reels</a>
+        <a href="#craft">Our Process</a>
+      </div>
+      <div class="footer-col">
+        <h4>Parlours</h4>
+        <a href="#parlours">Nungambakkam High Rd</a>
+        <a href="#parlours">Anna Nagar 2nd Ave</a>
+        <a href="#parlours">Besant Nagar Beach Rd</a>
+        <button class="footer-link-btn" id="openEventModalBtn3" type="button">Book Event Cart</button>
+      </div>
+      <div class="footer-col">
+        <h4>Batch Alerts</h4>
+        <p class="footer-small">Get notified when limited Alphonso or Filter Kaapi batches drop.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="you@domain.com" required aria-label="Email address" />
+          <button type="submit">Join</button>
+        </form>
+        <span class="newsletter-msg" id="newsletterMsg"></span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Royal Ice Creams Creamery Pvt. Ltd. All rights reserved.</span>
+      <span>Crafted in Chennai · Served at -14°C</span>
+    </div>
+  </footer>
+
+  <!-- Draggable Floating PiP Video Widget (Bottom Right) -->
+  <aside class="pip-widget" id="pipWidget" aria-label="Floating Creamery Video">
+    <div class="pip-drag-handle" id="pipDragHandle" title="Drag to move">
+      <span class="pip-dot"></span>
+      <span class="pip-title">LIVE CHURN REEL</span>
+      <div class="pip-controls">
+        <button class="pip-icon-btn" id="pipMuteBtn" type="button" aria-label="Toggle sound">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        </button>
+        <button class="pip-icon-btn" id="pipExpandBtn" type="button" aria-label="Open Reels Theater">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        </button>
+        <button class="pip-icon-btn" id="pipCloseBtn" type="button" aria-label="Close floating video">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="pip-video-stage" id="pipVideoStage">
+      <video id="pipVideo" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=400&q=80">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-serving-ice-cream-balls-in-a-glass-bowl-43597-large.mp4" type="video/mp4" />
+      </video>
+      <div class="pip-caption-bar">
+        <span>Belgian Espresso Swirl</span>
+        <span class="pip-tap-hint">Expand ↗</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Scoop Studio Product Modal (3D Hover Tilt + Staggered Flavor Notes) -->
+  <div class="modal-backdrop" id="scoopModalBackdrop" aria-hidden="true">
+    <div class="scoop-modal" id="scoopModal" role="dialog" aria-modal="true" aria-labelledby="modalFlavorTitle">
+      <button class="modal-close-btn" id="closeScoopModal" type="button" aria-label="Close Scoop Studio">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <div class="scoop-modal-grid">
+        <div class="scoop-tilt-stage" id="scoopTiltStage">
+          <div class="scoop-tilt-card" id="scoopTiltCard">
+            <img id="modalFlavorImg" src="" alt="" />
+            <div class="tilt-sheen" id="tiltSheen"></div>
+            <span class="modal-batch-pill" id="modalBatchCode">BATCH #048</span>
+          </div>
+          <p class="tilt-hint">Move cursor across scoop to inspect texture</p>
+        </div>
+
+        <div class="scoop-modal-details">
+          <span class="modal-category-tag" id="modalCategoryTag">SIGNATURE DAIRY</span>
+          <h3 id="modalFlavorTitle">Flavor Name</h3>
+          <p class="modal-desc" id="modalFlavorDesc"></p>
+
+          <div class="modal-notes-block">
+            <span class="mono-label">TASTING PROFILE</span>
+            <div class="notes-list" id="modalNotesList"></div>
+          </div>
+
+          <div class="modal-size-block">
+            <span class="mono-label">CHOOSE FORMAT</span>
+            <div class="size-pills" id="modalSizePills">
+              <button class="size-pill active" type="button" data-mult="1" data-size="Single Scoop (120ml)">Single · 120ml</button>
+              <button class="size-pill" type="button" data-mult="1.75" data-size="Double Cup (240ml)">Double · 240ml</button>
+              <button class="size-pill" type="button" data-mult="3.2" data-size="Hand-Packed Pint (500ml)">Pint · 500ml</button>
+            </div>
+          </div>
+
+          <div class="modal-meta-strip" id="modalMetaStrip"></div>
+
+          <div class="modal-cta-bar">
+            <div class="modal-price-wrap">
+              <span class="mono-label">PRICE</span>
+              <strong id="modalLivePrice">₹180</strong>
+            </div>
+            <button class="btn-primary modal-add-btn" id="modalAddToBagBtn" type="button">
+              <span>Add to Tasting Bag</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reels Theater Lightbox -->
+  <div class="reels-backdrop" id="reelsBackdrop" aria-hidden="true">
+    <div class="reels-theater" role="dialog" aria-modal="true" aria-label="Reels Theater">
+      <div class="reels-progress-row" id="reelsProgressRow"></div>
+
+      <div class="reels-topbar">
+        <div class="reels-author">
+          <span class="reels-avatar">R</span>
+          <div>
+            <strong>Royal Creamery Lab</strong>
+            <span id="reelMetaTag">Churn Room · Chennai</span>
+          </div>
+        </div>
+        <div class="reels-top-actions">
+          <button class="reels-ctrl-btn" id="reelMuteToggle" type="button" aria-label="Mute or unmute">Muted</button>
+          <button class="reels-ctrl-btn" id="closeReelsBtn" type="button" aria-label="Close Reels Theater">✕</button>
+        </div>
+      </div>
+
+      <div class="reels-stage">
+        <button class="reel-nav-btn prev" id="reelPrevBtn" type="button" aria-label="Previous reel">‹</button>
+        <video id="theaterVideo" playsinline autoplay muted loop></video>
+        <button class="reel-nav-btn next" id="reelNextBtn" type="button" aria-label="Next reel">›</button>
+      </div>
+
+      <div class="reels-bottom-card">
+        <div>
+          <span class="reel-flavor-kicker" id="reelFlavorKicker">FEATURED SCOOP</span>
+          <h4 id="reelTitle">Belgian Espresso Swirl</h4>
+          <p id="reelCaption">Double-shot Chikmagalur ristretto folded into dark couverture fudge.</p>
+        </div>
+        <button class="btn-sky" id="tasteThisFlavorBtn" type="button">Taste This Flavor →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event Cart Booking Modal -->
+  <div class="modal-backdrop" id="eventModalBackdrop" aria-hidden="true">
+    <div class="event-modal" role="dialog" aria-modal="true" aria-labelledby="eventModalTitle">
+      <button class="modal-close-btn" id="closeEventModal" type="button" aria-label="Close Event Booking">✕</button>
+      <span class="section-kicker">ROYAL GELATO CART</span>
+      <h3 id="eventModalTitle">Book our vintage creamery cart.</h3>
+      <p class="event-sub">Share your date and guest count for an instant menu estimate and tasting appointment.</p>
+
+      <form class="event-form" id="eventForm">
+        <div class="form-row">
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="Ananya Sundaram" required />
+          </label>
+          <label>
+            <span>Phone / WhatsApp</span>
+            <input type="tel" name="phone" placeholder="+91 98400 12345" required />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>
+            <span>Event Date</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>Estimated Guests</span>
+            <select name="guests" id="eventGuestsSelect">
+              <option value="80">50 – 100 Guests (₹18,500 est.)</option>
+              <option value="180">100 – 250 Guests (₹34,000 est.)</option>
+              <option value="400">250 – 500 Guests (₹62,000 est.)</option>
+              <option value="700">500+ Guests (Custom Quote)</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          <span>Venue / Notes</span>
+          <textarea name="notes" rows="3" placeholder="ECR lawn reception, looking for 4 signature flavors + live waffle cones..."></textarea>
+        </label>
+        <button class="btn-primary full-width" type="submit">Confirm Cart Inquiry</button>
+        <div class="event-form-status" id="eventFormStatus"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Tasting Bag Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Tasting Bag" aria-hidden="true">
+    <div class="bag-header">
+      <div>
+        <h3>Your Tasting Bag</h3>
+        <span class="mono-label">INSULATED CHENNAI DISPATCH</span>
+      </div>
+      <button class="modal-close-btn static-close" id="closeBagBtn" type="button" aria-label="Close Tasting Bag">✕</button>
+    </div>
+
+    <div class="bag-items" id="bagItems"></div>
+
+    <div class="bag-footer">
+      <!-- Dry Ice Toggle -->
+      <label class="dry-ice-toggle">
+        <div class="dry-ice-info">
+          <strong>Dry-Ice Thermal Pack (+₹60)</strong>
+          <span>Keeps scoops solid at -14°C for up to 3 hours</span>
+        </div>
+        <input type="checkbox" id="dryIceCheckbox" checked />
+        <span class="toggle-track"></span>
+      </label>
+
+      <!-- Promo Code -->
+      <form class="promo-row" id="promoForm">
+        <input type="text" id="promoInput" placeholder="Promo code (try ROYAL15)" aria-label="Promo code" />
+        <button type="submit">Apply</button>
+      </form>
+      <div class="promo-feedback" id="promoFeedback"></div>
+
+      <!-- Totals -->
+      <div class="bag-totals">
+        <div class="total-line"><span>Subtotal</span><span id="bagSubtotal">₹0</span></div>
+        <div class="total-line" id="bagDryIceRow"><span>Dry-Ice Thermal Pack</span><span id="bagDryIceCost">₹60</span></div>
+        <div class="total-line discount-line hidden" id="bagDiscountRow"><span>Promo (ROYAL15)</span><span id="bagDiscount">-₹0</span></div>
+        <div class="total-line grand-total"><span>Total</span><span id="bagGrandTotal">₹0</span></div>
+      </div>
+
+      <button class="btn-primary full-width" id="checkoutBtn" type="button">Place Chilled Order</button>
+      <div class="checkout-toast" id="checkoutToast"></div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="global-toast" id="globalToast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
